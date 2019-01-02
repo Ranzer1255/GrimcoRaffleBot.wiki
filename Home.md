@@ -3,13 +3,9 @@ Welcome to the GrimcoRaffleBot wiki!
 Full Command List
 
 Admin
-
 help: Gives a list of avaliable command
-
 info: Information about Caex and Author
-
 ping: pong!
-
 set-prefix: Set prefix for the Guild (requires Administrator permision)
 
 
