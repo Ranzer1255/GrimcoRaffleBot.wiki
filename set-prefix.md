@@ -1,0 +1,1 @@
+use this command to set the prefix the bot listens for
