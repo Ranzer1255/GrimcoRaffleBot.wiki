@@ -14,4 +14,4 @@ withdraw: remove your name from the raffle
 
 Xp
 earn-xp: Set xp earnings for current text channel
-(xp-settings)[https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/set-prefix]: change the default settings for XP earnings
+[xp-settings](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/set-prefix): change the default settings for XP earnings
