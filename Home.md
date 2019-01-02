@@ -10,7 +10,7 @@ info: Information about Caex and Author
 
 ping: pong!
 
-set-prefix: Set prefix for the Guild (requires Administrator permission)
+[set-prefix](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/set-prefix): Set prefix for the Guild (requires Administrator permission)
 
 
 Raffle
@@ -25,4 +25,4 @@ Xp
 
 earn-xp: Set xp earnings for current text channel
 
-[xp-settings](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/set-prefix): change the default settings for XP earnings
+[xp-settings]: change the default settings for XP earnings
