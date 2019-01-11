@@ -8,7 +8,7 @@ Full Command List
   * info: Information about the bot and it's author
   * ping: pong!
   * [set-prefix](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/set-prefix): Set prefix for the Guild (requires Administrator permission)
-* Raffle
+* [Raffle](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Raffle)
   * enter: enter the Raffle
   * raffle: Be fair when giving stuff
   * withdraw: remove your name from the raffle
