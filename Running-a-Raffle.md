@@ -9,25 +9,37 @@ Run the enable command
 `!raffle enable` 
 
 you can call this command again to **disable** raffles in a channel if you have changed your mind
-# Opening a Raffle
+
+### Opening a Raffle
+
 Starting a raffle is rather straight forward. call the command: 
 
 `!raffle open`
 
-this will open a raffle to entries in the text channel it was called as well as clear any previously existing raffle entrants from the system if it wasn't cleared before
-#Entering a Raffle
+this will open a raffle to entries in the text channel it was called as well as clear any previously existing raffle entrants from the system if it wasn't cleared before.
+
+while the raffle is open. you can call the command: 
+
+`!raffle`
+
+to see the current status of the raffle as well as how many entries you have
+
+### Entering a Raffle
+
 To enter, entrants call the command:
 
 `!enter` or `!raffle enter` (they both do the same thing) 
 
 this will add their name to the list of potential winners
-#closing a raffle (optional step)
+### Closing a raffle (optional step)
 if you wish to close a raffle to entrants before drawing a winner call the command:
 
 `!raffle close`
 
 this will close the raffle and prevent any further entries. the raffle however is still active and can be drawn from at any time
-#Drawing a winner and ending a raffle
+
+### Drawing a winner and ending a raffle
+
 To draw a winner simply call the command: 
 
 `!raffle draw`
