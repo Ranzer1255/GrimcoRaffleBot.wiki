@@ -31,9 +31,6 @@ To enter, entrants call the command:
 `!enter` or `!raffle enter` (they both do the same thing) 
 
 this will add their name to the list of potential winners
-### Closing a raffle (optional step)
-if you wish to close a raffle to entrants before drawing a winner call the command:
-
 ### Withdrawing from a raffle
 
 if for some reason you decide to back out of a raffle, call the command:
@@ -47,6 +44,9 @@ administrators can also remove individuals from a raffle bay calling:
 `!withdraw @user1 @user2...`
 
 removing the mentioned user/users from the raffle
+
+### Closing a raffle (optional step)
+if you wish to close a raffle to entrants before drawing a winner call the command:
 
 `!raffle close`
 
