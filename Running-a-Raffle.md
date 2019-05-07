@@ -34,6 +34,20 @@ this will add their name to the list of potential winners
 ### Closing a raffle (optional step)
 if you wish to close a raffle to entrants before drawing a winner call the command:
 
+### Withdrawing from a raffle
+
+if for some reason you decide to back out of a raffle, call the command:
+
+`!withdraw` or `!raffle withdraw` (both do the same thing)
+
+your name will be removed from the raffle
+
+administrators can also remove individuals from a raffle bay calling:
+
+`!withdraw @user1 @user2...`
+
+removing the mentioned user/users from the raffle
+
 `!raffle close`
 
 this will close the raffle and prevent any further entries. the raffle however is still active and can be drawn from at any time
