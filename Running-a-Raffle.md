@@ -58,7 +58,7 @@ To draw a winner simply call the command:
 
 `!raffle draw`
 
-this will close the raffle to new entries (if not done previously) and select, at random, one name from the list then announce the winner. However the raffle is still active, but closed. So you can draw as many names as you have entries.
+this will close the raffle to new entries (if not done previously) and remove, at random, one name from the list then announce this name as the winner. The raffle is still active and you can continue to draw as many names as you have entries.
 
 To end the raffle and clear the entries call the command: 
 
