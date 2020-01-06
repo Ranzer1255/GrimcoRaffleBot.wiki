@@ -4,7 +4,9 @@ adds a role to a user for a number of days
 
 after the time elapses, the role will be automatically removed from the user
 
-roles can be removed before the time has elapsed by calling [removerole]
+roles can be removed before the time has elapsed by calling [removerole](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/removerole)
+
+also see [removerole](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/removerole) [modrole]([removerole](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/modrole)
 
 
 * Usage syntax
