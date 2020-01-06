@@ -4,3 +4,12 @@ adds and removes roles that are allowed to moderate this server
   * add: adds a role that can moderate
   * remove: removes a role that can moderate
 
+* Usage syntax
+  * arguments in `<>` are to be substituted with the requested value
+  * arguments in `[]` are optional and can be ignored
+  * arguments in `{}` mean pick one from the list separated by `|`
+
+Usage
+
+`<prefix>modrole [<{add | remove}> <role>]`
+
