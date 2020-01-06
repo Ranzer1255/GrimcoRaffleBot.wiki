@@ -4,9 +4,12 @@ Welcome to the GrimcoRaffleBot wiki!
 Full Command List
 
 * Admin
+  * [addrole](): adds a timed role to a user for a number of days
   * [help](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Help): Gives a list of avaliable command
   * info: Information about the bot and it's author
+  * modrole: adds and removes roles that are allowed to moderate this server
   * ping: pong!
+  * removerole: removes a timed role from a user prematurely 
   * [set-prefix](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/set-prefix): Set prefix for the Guild (requires Administrator permission)
 * [Raffle](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Raffle)
   * [enter](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Running-a-Raffle#entering-a-raffle): enter the Raffle
