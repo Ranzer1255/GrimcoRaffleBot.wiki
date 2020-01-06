@@ -4,7 +4,7 @@ Welcome to the GrimcoRaffleBot wiki!
 Full Command List
 
 * Admin
-  * [addrole](): adds a timed role to a user for a number of days
+  * [addrole](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/addrole): adds a timed role to a user for a number of days
   * [help](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Help): Gives a list of avaliable command
   * info: Information about the bot and it's author
   * modrole: adds and removes roles that are allowed to moderate this server
