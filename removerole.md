@@ -2,7 +2,7 @@ removerole
 
 removes a timed role from a user
 
-also see: [addrole](), [modrole]()
+also see: [addrole](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/addrole), [modrole](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/modrole)
 
 
 
