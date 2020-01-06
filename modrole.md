@@ -11,5 +11,5 @@ adds and removes roles that are allowed to moderate this server
 
 Usage
 
-`<prefix>modrole [<{add | remove}> <role>]`
+`<prefix>modrole [{add | remove} <role>]`
 
