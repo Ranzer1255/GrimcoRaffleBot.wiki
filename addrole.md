@@ -16,4 +16,4 @@ also see [removerole](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/remover
 
 Usage
 
-`<prefix>addrole <@user1> [<@user2>...] <num of days>`
+`<prefix>addrole <role> <@user1> [<@user2>...] <num of days>`
