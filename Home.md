@@ -24,3 +24,5 @@ Full Command List
     * [role](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Managing-Raffle-Settings#roles): modify the list of roles that can run a raffle
     * [user](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Managing-Raffle-Settings#banning-users-from-raffles): Manage user access to raffles
     * [enable](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Running-a-Raffle#enable-raffles-in-channel): toggle if raffles are allowed in this channel
+* Misc
+  * [fold](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/TLoG-Folding-At-Home): TLoG's current Folding@Home stats
