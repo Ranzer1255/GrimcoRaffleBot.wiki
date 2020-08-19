@@ -26,3 +26,4 @@ Full Command List
     * [enable](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/Running-a-Raffle#enable-raffles-in-channel): toggle if raffles are allowed in this channel
 * Misc
   * [fold](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/TLoG-Folding-At-Home): TLoG's current Folding@Home stats
+  * [roll](https://github.com/Ranzer1255/GrimcoRaffleBot/wiki/roll): Rolls dice using standard RPG dice notation
